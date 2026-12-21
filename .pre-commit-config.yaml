@@ -23,9 +23,9 @@ repos:
         args: [--config, .golangci.yaml, --fix]
 
   - repo: https://github.com/norwoodj/helm-docs
-    rev: v1.14.2
+    rev: v1.16.1
     hooks:
-      - id: helm-docs
+      - id: helm-docs-built
         args:
           - --chart-search-root=chart
 
